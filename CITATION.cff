@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "MultiLevelBias: multi-level bias analysis and detection (SpaceBias, ActivationBias, WeightBias)"
+type: software
+license: MIT
+version: 1.0.0
+authors:
+  - family-names: Serna
+    given-names: Ignacio
+    affiliation: "Center for Humans and Machines, Max Planck Institute for Human Development"
+  - family-names: Morales
+    given-names: Aythami
+    affiliation: "BiometricsAI, Universidad Autonoma de Madrid; Department of Mathematics, Universidad de Las Palmas de Gran Canaria"
+  - family-names: Fierrez
+    given-names: Julian
+    affiliation: "BiometricsAI, Universidad Autonoma de Madrid"
+preferred-citation:
+  type: article
+  title: "Unraveling Machine Behavior by Multi-Level Bias Analysis and Detection: Methodology and Application to Computer Vision"
+  authors:
+    - family-names: Serna
+      given-names: Ignacio
+    - family-names: Morales
+      given-names: Aythami
+    - family-names: Fierrez
+      given-names: Julian
+  journal: "Pattern Recognition"
+  year: 2026
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2607.07236
+      description: "arXiv preprint"

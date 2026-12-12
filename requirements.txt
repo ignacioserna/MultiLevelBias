@@ -1,0 +1,7 @@
+tensorflow>=2.13,<2.16
+numpy
+scipy>=1.9
+scikit-learn>=1.2
+joblib>=1.3
+tqdm
+matplotlib
