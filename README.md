@@ -1,6 +1,6 @@
 # Unraveling Machine Behavior by Multi-Level Bias Analysis and Detection
 
-Official code of **"Unraveling Machine Behavior by Multi-Level Bias Analysis and Detection: Methodology and Application to Computer Vision"**, accepted in *Pattern Recognition*.
+Official code of **"Unraveling Machine Behavior by Multi-Level Bias Analysis and Detection: Methodology and Application to Computer Vision"**, in *Pattern Recognition*.
 
 **Ignacio Serna**<sup>1</sup>, **Aythami Morales**<sup>2,3</sup>, **Julian Fierrez**<sup>2</sup>  
 <sup>1</sup> Center for Humans and Machines, Max Planck Institute for Human Development, Berlin, Germany  
@@ -9,7 +9,7 @@ Official code of **"Unraveling Machine Behavior by Multi-Level Bias Analysis and
 
 [[arXiv:2607.07236]](https://arxiv.org/abs/2607.07236)
 
-<p align="center"><img src="assets/taxonomy.png" width="85%" alt="Taxonomy of the effects of bias in neural networks"></p>
+<p align="center"><img src="assets/taxonomy.pdf" width="85%" alt="Taxonomy of the effects of bias in neural networks"></p>
 
 Bias audits usually treat a model as a black box and only compare its outputs across groups. This repository implements three detectors that look **inside** the network, one for each internal level of the taxonomy above:
 
@@ -21,7 +21,7 @@ Bias audits usually treat a model as a black box and only compare its outputs ac
 
 The methods are applied to gender classification on face images (DiveFace) and to digit classification on a colored-MNIST benchmark with controlled bias severity.
 
-<p align="center"><img src="assets/methodology.png" width="100%" alt="Analysis of bias at four levels"></p>
+<p align="center"><img src="assets/methodology.pdf" width="100%" alt="Analysis of bias at four levels"></p>
 
 ## Contents
 
