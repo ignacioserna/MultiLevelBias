@@ -2,7 +2,7 @@
 
 The colored-MNIST experiments use 91,000 trained models: 13 configurations × 7,000 models each. The configurations are red-, green- and blue-biased models at severities I–IV, plus unbiased models. These populations are too large for GitHub (≈ 10.8 GB), so they are distributed separately.
 
-**Download:** *link to be added*
+**Download:** https://doi.org/10.5281/zenodo.25195109
 
 Put the downloaded `.npy` files in this folder; they are ignored by git.
 
